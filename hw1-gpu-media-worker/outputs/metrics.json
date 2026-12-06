@@ -1,0 +1,111 @@
+{
+  "run_date_utc": "2026-12-06T20:12:41+00:00",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "mode": "endpoint",
+  "gpu": "L40S",
+  "price_per_hour_usd": 0.81,
+  "price_read": "2026-12-06",
+  "settings": {
+    "width": 512,
+    "height": 512,
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": "people, person, child, face, hands, text, letters, words, watermark, logo, flag with symbols, blurry, deformed",
+    "size": "512x512",
+    "seed": 7
+  },
+  "template": "A warm children's storybook illustration, centered composition. The hero object: {gift}, wrapped in {colors} paper with a big bow, placed in front of {landmark}. Nearby: {food} on a small table. Festive, joyful, celebrating {country}. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names.",
+  "startup_s": 346.1,
+  "load_s": 0.0,
+  "fixed_s": 346.1,
+  "latency_s": [
+    6.086,
+    2.221,
+    2.12,
+    2.22,
+    2.132,
+    2.309,
+    2.123,
+    2.112,
+    2.208,
+    2.281
+  ],
+  "median_s": 2.214,
+  "generation_wall_s": 25.8,
+  "billed_wall_s": 737.3,
+  "api_price_usd": 0.000262144,
+  "cost": {
+    "marginal_compute_usd": 0.0004981500000000002,
+    "fixed_run_usd": 0.07787417791485787,
+    "projected_compute_usd_per_asset": {
+      "1": 0.07837232791485788,
+      "10": 0.008285567791485787,
+      "100": 0.001276891779148579,
+      "1000": 0.000576024177914858
+    },
+    "breakeven_assets": 0
+  },
+  "assets": [
+    {
+      "file": "k01-italy.png",
+      "bytes": 430127,
+      "sha256": "6bc6d7db9e65df68a0c0e0860c6cc081c479848869c2bec654a751d5a22ae8d2",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: a telescope, wrapped in green, white and red paper with a big bow, placed in front of the Colosseum in Rome. Nearby: a pizza on a small table. Festive, joyful, celebrating Italy. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k02-china.png",
+      "bytes": 512867,
+      "sha256": "16c23128e5be44bbd08f748e931b3da1865c6fcaadfb2567db7ede227939fb9a",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: a wooden train set, wrapped in red and gold paper with a big bow, placed in front of the Great Wall of China winding over green hills. Nearby: a bamboo basket of dumplings on a small table. Festive, joyful, celebrating China. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k03-egypt.png",
+      "bytes": 455621,
+      "sha256": "0b9e611a736b387a0e442162a0ce8835a2313d786fb7c2def5681ca02e1f2169",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: a robot kit, wrapped in red, white and black paper with a big bow, placed in front of the pyramids of Giza in the desert. Nearby: a bowl of dates on a small table. Festive, joyful, celebrating Egypt. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k04-israel.png",
+      "bytes": 515874,
+      "sha256": "b98cad5574801363704e4680342f02b657523d2969756eaed98d258476a04d55",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: a paint set, wrapped in blue and white paper with a big bow, placed in front of the ancient stone walls of Jerusalem. Nearby: a plate of hummus with warm pita and falafel on a small table. Festive, joyful, celebrating Israel. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k05-greece.png",
+      "bytes": 469637,
+      "sha256": "b9dd85691e1dc380d001a5dcd9cd15556f0568b66201779f29c8300dbfa24ba0",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: a microscope, wrapped in blue and white paper with a big bow, placed in front of white houses with blue domes on Santorini. Nearby: a bowl of olives and feta cheese on a small table. Festive, joyful, celebrating Greece. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k06-usa.png",
+      "bytes": 446540,
+      "sha256": "ef58b11e29f9836c24ba26e2cf2df0377cd32f5fe62b014d5d40d5cb46b89fa3",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: a plush reindeer, wrapped in red, white and blue paper with a big bow, placed in front of the Statue of Liberty in New York harbor. Nearby: a burger with fries on a small table. Festive, joyful, celebrating USA. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k07-india.png",
+      "bytes": 428007,
+      "sha256": "077cf2f92763513f41a9ffc19766c672e5e8c83f5bf63ad8965a032a74c2c260",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: a soccer ball, wrapped in saffron, white and green paper with a big bow, placed in front of the Taj Mahal. Nearby: a thali platter with rice and small bowls of curries on a small table. Festive, joyful, celebrating India. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k08-thailand.png",
+      "bytes": 490917,
+      "sha256": "6878036ef264accfc6e50fd8e97a806fc9a2f2fc1150f53399a3a1396be1760b",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: ice skates, wrapped in red, white and blue paper with a big bow, placed in front of a golden Thai temple with tall spires. Nearby: a plate of stir-fried noodles on a small table. Festive, joyful, celebrating Thailand. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k09-switzerland.png",
+      "bytes": 434864,
+      "sha256": "d7a8bb1dae40fddda08dbf03df2127b290a8f88ecda75bcab2e6108e98acf89f",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: building blocks, wrapped in red and white paper with a big bow, placed in front of snowy Alps with the Matterhorn and a wooden chalet. Nearby: a pot of cheese fondue on a small table. Festive, joyful, celebrating Switzerland. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    },
+    {
+      "file": "k10-south-africa.png",
+      "bytes": 500977,
+      "sha256": "a03f680f1d6fcaa54c527c11e1e89523f825dabe785740032f985fa8221388ea",
+      "prompt": "A warm children's storybook illustration, centered composition. The hero object: a storybook, wrapped in green, gold, red and blue paper with a big bow, placed in front of Table Mountain above Cape Town. Nearby: a plate of grilled steak and sausages on a small table. Festive, joyful, celebrating South Africa. Warm vibrant colors, whimsical picture-book style. No people, no faces, no text, no letters, no logos, no brand names."
+    }
+  ],
+  "failed": []
+}
