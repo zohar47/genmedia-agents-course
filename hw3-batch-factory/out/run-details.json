@@ -1,0 +1,42 @@
+{
+  "cost": {
+    "gpu_hours": 0.589242375,
+    "gpu_usd": 0.50085601875,
+    "judge_usd": 0.008605300000000001,
+    "total_usd": 0.50946131875
+  },
+  "finished_at": "2026-12-21T09:48:32.641726+00:00",
+  "job_seconds": {
+    "g01": 415.38844,
+    "g02": 407.635348,
+    "g03": 485.586667,
+    "g03-resume": 399.31004,
+    "g04": 413.352055
+  },
+  "jobs": {
+    "g01": "aijob-e00xwrhrkm1vphwh1w",
+    "g02": "aijob-e00trkfw77ynyhagdw",
+    "g03": "aijob-e00hjyjce6jgp549rp",
+    "g03-resume": "aijob-e00r3v9badc1wcntdq",
+    "g04": "aijob-e00xe3sw8sngxgxb9d"
+  },
+  "limits": {
+    "budget_usd": 4.0,
+    "deadline_minutes": 120,
+    "judge_price": {
+      "input_per_m": 0.1,
+      "output_per_m": 0.3
+    },
+    "min_pass_rate": 0.3,
+    "spot_rate": 0.85
+  },
+  "originals_unchanged": true,
+  "pass_rate": 0.29,
+  "probe_cost_usd": 0.0919,
+  "run_id": "hw3-factory-a45247d8e99d",
+  "started_at": "2026-12-21T09:12:39.645974+00:00",
+  "verdicts": {
+    "PASS": 29,
+    "RETRY": 71
+  }
+}

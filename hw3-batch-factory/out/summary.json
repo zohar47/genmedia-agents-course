@@ -1,0 +1,47 @@
+{
+  "accepted_illustrations": 29,
+  "actual_wall_min": 35.9,
+  "completed_before_interruption": [
+    "k51",
+    "k52",
+    "k53",
+    "k54",
+    "k55"
+  ],
+  "completed_records": 100,
+  "generated_on_resume": [
+    "k56",
+    "k57",
+    "k58",
+    "k59",
+    "k60",
+    "k61",
+    "k62",
+    "k63",
+    "k64",
+    "k65",
+    "k66",
+    "k67",
+    "k68",
+    "k69",
+    "k70",
+    "k71",
+    "k72",
+    "k73",
+    "k74",
+    "k75"
+  ],
+  "job_ids": [
+    "aijob-e00xwrhrkm1vphwh1w",
+    "aijob-e00trkfw77ynyhagdw",
+    "aijob-e00xe3sw8sngxgxb9d",
+    "aijob-e00hjyjce6jgp549rp",
+    "aijob-e00r3v9badc1wcntdq"
+  ],
+  "outcome": "acceptance_rate_below_minimum",
+  "peak_parallel_jobs": 2,
+  "records": 200,
+  "regenerated_count": 0,
+  "reviewed_illustrations": 100,
+  "total_cost_usd": 0.6014
+}

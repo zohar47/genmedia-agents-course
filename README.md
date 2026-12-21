@@ -6,6 +6,7 @@ My homework and capstone for the DataTalks.Club x Nebius course (2026 cohort).
 |---|---|
 | [hw1-gpu-media-worker](hw1-gpu-media-worker) | HW1: GPU Media Worker |
 | [hw2-media-agent](hw2-media-agent) | HW2: Media Agent |
+| [hw3-batch-factory](hw3-batch-factory) | HW3: Factory Scale Challenge |
 
 ## Credits
 

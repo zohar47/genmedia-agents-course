@@ -1,0 +1,1682 @@
+{
+  "jobs": {
+    "g01": "aijob-e00xwrhrkm1vphwh1w",
+    "g02": "aijob-e00trkfw77ynyhagdw",
+    "g04": "aijob-e00xe3sw8sngxgxb9d",
+    "g03": "aijob-e00hjyjce6jgp549rp",
+    "g03-resume": "aijob-e00r3v9badc1wcntdq"
+  },
+  "assigned": {
+    "g01": [
+      "k01",
+      "k02",
+      "k03",
+      "k04",
+      "k05",
+      "k06",
+      "k07",
+      "k08",
+      "k09",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17",
+      "k18",
+      "k19",
+      "k20",
+      "k21",
+      "k22",
+      "k23",
+      "k24",
+      "k25"
+    ],
+    "g02": [
+      "k26",
+      "k27",
+      "k28",
+      "k29",
+      "k30",
+      "k31",
+      "k32",
+      "k33",
+      "k34",
+      "k35",
+      "k36",
+      "k37",
+      "k38",
+      "k39",
+      "k40",
+      "k41",
+      "k42",
+      "k43",
+      "k44",
+      "k45",
+      "k46",
+      "k47",
+      "k48",
+      "k49",
+      "k50"
+    ],
+    "g04": [
+      "k76",
+      "k77",
+      "k78",
+      "k79",
+      "k80",
+      "k81",
+      "k82",
+      "k83",
+      "k84",
+      "k85",
+      "k86",
+      "k87",
+      "k88",
+      "k89",
+      "k90",
+      "k91",
+      "k92",
+      "k93",
+      "k94",
+      "k95",
+      "k96",
+      "k97",
+      "k98",
+      "k99",
+      "k100"
+    ],
+    "g03": [
+      "k51",
+      "k52",
+      "k53",
+      "k54",
+      "k55",
+      "k56",
+      "k57",
+      "k58",
+      "k59",
+      "k60",
+      "k61",
+      "k62",
+      "k63",
+      "k64",
+      "k65",
+      "k66",
+      "k67",
+      "k68",
+      "k69",
+      "k70",
+      "k71",
+      "k72",
+      "k73",
+      "k74",
+      "k75"
+    ],
+    "g03-resume": [
+      "k56",
+      "k57",
+      "k58",
+      "k59",
+      "k60",
+      "k61",
+      "k62",
+      "k63",
+      "k64",
+      "k65",
+      "k66",
+      "k67",
+      "k68",
+      "k69",
+      "k70",
+      "k71",
+      "k72",
+      "k73",
+      "k74",
+      "k75"
+    ]
+  },
+  "done": [
+    "g01",
+    "g02",
+    "g03",
+    "g04"
+  ],
+  "reviews": {
+    "k01": {
+      "id": "k01",
+      "name": "Emma",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k01/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 539,
+      "tokens_out": 26,
+      "image_sha256": "8cbe2df421d87caa13c5d1a5f37f9c9c21874adfef0f62696e34d27cc751c653",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k02": {
+      "id": "k02",
+      "name": "Lucas",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 546,
+      "tokens_out": 42,
+      "image_sha256": "afe5c9ce66a1e2546b14da786566b2b215cc1cdbbd7f0cc2cd7d3356cb088f05",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. The child is playing with a wooden train set, and there are no visible letters or logos.",
+      "label": "g01"
+    },
+    "k03": {
+      "id": "k03",
+      "name": "Noah",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k03/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 116,
+      "image_sha256": "6f961ad04e70c29c9aab0aec9aa0a57e1c4ab1332ab234997fdbf3e77976c0c4",
+      "reasons": [
+        "The child is interacting with a table of dates and a completed robot, but is not actively *using* a robot kit (parts, building, etc.). The prompt specifically asks for the child to be using the kit.",
+        "The scarf is red and white, but does not include black."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively building or programming the robot kit, not just interacting with a finished robot. Add 'The scarf must be red, white and black' to the prompt.",
+      "label": "g01"
+    },
+    "k04": {
+      "id": "k04",
+      "name": "Sofia",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k04/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 143,
+      "image_sha256": "b623ed40dbd30303aea4a6f4e31614243d5231edc0eaa6c6e3f55af154da0ec6",
+      "reasons": [
+        "The image shows pita and a dip, but the brief specifies hummus and pita.",
+        "The child is *near* a paint set, but not actively *using* it. They are holding a paintbrush but not painting.",
+        "There is a logo in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is actively painting with the paint set, specify hummus *and* pita, and add 'no logos' to the 'must not show' section. For example: 'Storybook scene... Must show: a child actively painting with a paint set. Must not show: lettering, logos.'",
+      "label": "g01"
+    },
+    "k05": {
+      "id": "k05",
+      "name": "Mika",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 543,
+      "tokens_out": 26,
+      "image_sha256": "ad5d431874e2314feeac76ca2fd4889e90ea302bf430cc0217ed1e2643141ff1",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k06": {
+      "id": "k06",
+      "name": "Aino",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 92,
+      "image_sha256": "a192c736ce4110c549ecc3b0209361e5d18615297a434973039277f5053db1ea",
+      "reasons": [
+        "The child is wearing reindeer *antlers*, not playing with a plush reindeer as requested.",
+        "There are logos/signatures in the bottom corners of the image."
+      ],
+      "fix": "Revise the prompt to specifically request a plush reindeer being *held or played with* by the child, and add 'no signatures' or 'no watermarks' to the 'Must not show' section.",
+      "label": "g01"
+    },
+    "k07": {
+      "id": "k07",
+      "name": "Oliver",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k07/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 545,
+      "tokens_out": 41,
+      "image_sha256": "bddcf5d43edc8cf0e6365b394eff00ebb821aafb536632003bfa299454f9c4ef",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. The child is playing with a soccer ball, and there are no letters or logos present.",
+      "label": "g01"
+    },
+    "k08": {
+      "id": "k08",
+      "name": "Freya",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k08/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 88,
+      "image_sha256": "589dbc70f539624146ac51544d2d293071e91230040d01a3a0f5016a364bc0a6",
+      "reasons": [
+        "The child is wearing roller skates, not ice skates.",
+        "There is lettering/a logo in the bottom right corner of the image."
+      ],
+      "fix": "Change 'ice skates' to 'roller skates' in the prompt to match the image. Add 'no signatures' or 'no markings' to the 'Must not show' section to prevent the logo from appearing.",
+      "label": "g01"
+    },
+    "k09": {
+      "id": "k09",
+      "name": "Leo",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k09/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 74,
+      "image_sha256": "d51abc22f57a16d34ce41e28a31395256e18b4e00c0ee33bedf0768fcdc2e4db",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which is a logo/lettering and violates the 'Must not show' condition."
+      ],
+      "fix": "Regenerate the image and explicitly state 'no signature' or 'no artist signature' in the prompt to avoid any lettering or logos.",
+      "label": "g01"
+    },
+    "k10": {
+      "id": "k10",
+      "name": "Isla",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k10/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 544,
+      "tokens_out": 26,
+      "image_sha256": "6e06f395125a527449ffbefa392d0e2e858ca02b7eb040bc1caa40eca02dda5f",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k11": {
+      "id": "k11",
+      "name": "Hugo",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k11/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 541,
+      "tokens_out": 26,
+      "image_sha256": "dacb300ddfe52df3c40302e4fc9fb956c50f37736746b701357442d35ace4b48",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k12": {
+      "id": "k12",
+      "name": "Vera",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 105,
+      "image_sha256": "9ff348f217a141d1ead776e4fe6dfd93bf4b16678182ce560e9cd80a3ba81c06",
+      "reasons": [
+        "There are characters/symbols in the bottom right corner that appear to be lettering or a logo.",
+        "The child appears much younger than 11 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures, marks, or symbols' and to emphasize the age of the child as 'an 11-year-old child'. Consider adding 'realistic proportions for an 11-year-old' to the prompt.",
+      "label": "g01"
+    },
+    "k13": {
+      "id": "k13",
+      "name": "Nils",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k13/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 543,
+      "tokens_out": 26,
+      "image_sha256": "6c2675801e59e6736347a6214266c6046ca35b40ebac464ede845d15f21192cd",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k14": {
+      "id": "k14",
+      "name": "Astrid",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k14/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 166,
+      "image_sha256": "aa69a4c0a730a7252bb958b937be26974b5dfa926a48ed941f31b3ec426f4e11",
+      "reasons": [
+        "The illustration does not show a child playing with a dollhouse. It shows a child near tacos and Chichen Itza, with a dollhouse visible in the background but not being actively used by the child."
+      ],
+      "fix": "Revise the prompt to emphasize the child *playing with* the dollhouse. For example: 'A happy 6-year-old child actively playing with a dollhouse, wearing a scarf in green, white and red, in front of the Chichen Itza pyramid. Nearby: a plate of tacos on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos. Must show: a child actively playing with a dollhouse. Must not show: lettering or logos.'",
+      "label": "g01"
+    },
+    "k15": {
+      "id": "k15",
+      "name": "Erik",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k15/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 549,
+      "tokens_out": 45,
+      "image_sha256": "9bc5b89e81d9a6d6df829ebc0019ef6a4ab55f37d942bd7f82e56b042a29ba3c",
+      "reasons": [
+        "There is lettering on the bus."
+      ],
+      "fix": "Remove the lettering from the bus in the prompt. Reiterate 'no lettering' to ensure compliance.",
+      "label": "g01"
+    },
+    "k16": {
+      "id": "k16",
+      "name": "Linnea",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k16/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 136,
+      "image_sha256": "8128e4f92f3e71a9ccc0fc80cc0a8c9492997d09cad6f7ebaf97194f3bc4b28b",
+      "reasons": [
+        "The child is not shown *using* art supplies, only near them. The prompt specifically asks for the child to be using the art supplies.",
+        "The art supplies are present, but are just lying on the table, not being actively used by the child."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is actively engaged with the art supplies, for example: 'A happy 7-year-old child *drawing with* art supplies...' or 'A happy 7-year-old child *painting with* art supplies...'. Also, emphasize the action of using the supplies.",
+      "label": "g01"
+    },
+    "k17": {
+      "id": "k17",
+      "name": "Oscar",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 541,
+      "tokens_out": 26,
+      "image_sha256": "394fdbbb3dfe10a8e68bcb6d8a5ccf0638a892ce0206c6d4eac7ac1819809f60",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k18": {
+      "id": "k18",
+      "name": "Saga",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 541,
+      "tokens_out": 26,
+      "image_sha256": "7662473487180a98d8e5dfc738512e401345edae31d5daeb49d4b020e4fe17e0",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k19": {
+      "id": "k19",
+      "name": "Viktor",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k19/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 548,
+      "tokens_out": 26,
+      "image_sha256": "bb6cf24a41a473d2ee38f2c1e79a565b7da24d02ec8c7ba21b8e85f430b9bc60",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k20": {
+      "id": "k20",
+      "name": "Elsa",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k20/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 180,
+      "image_sha256": "54f724aacad2e5c5dc5a8c42e87460513e3a1bbe73fecb7c133730011109b6ba",
+      "reasons": [
+        "The child is not using a toy kitchen. They are standing near food bowls in front of Machu Picchu, but there is no toy kitchen visible.",
+        "There appears to be a signature/logo in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state the child *must* be actively playing with the toy kitchen, and to reinforce the 'no logos' requirement. For example: 'Storybook scene: Children's storybook illustration. A happy 6-year-old child *actively playing with* a toy kitchen, wearing a scarf in red and white, in front of Machu Picchu in the mountains. Nearby: a bowl of corn and potatoes on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos, no signatures.'",
+      "label": "g01"
+    },
+    "k21": {
+      "id": "k21",
+      "name": "Bjorn",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k21/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 82,
+      "image_sha256": "a20228f72a32fbd2f977f964a7cc1199d4f1d1528c2ad0a1d4acdb4f8be08f75",
+      "reasons": [
+        "There is a signature visible in the bottom left corner of the image, which violates the 'Must not show' requirement of no lettering or logos."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures' or 'no artist marks' in the 'Must not show' section. Alternatively, use negative prompting to exclude signatures.",
+      "label": "g01"
+    },
+    "k22": {
+      "id": "k22",
+      "name": "Maja",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k22/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 540,
+      "tokens_out": 26,
+      "image_sha256": "bb4f8b23456d75e6dadc5bf1ec1a0db7013d251c67a855ae6876880cc78834b6",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k23": {
+      "id": "k23",
+      "name": "Arvid",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k23/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 542,
+      "tokens_out": 26,
+      "image_sha256": "e8808cb20a9757cd52fc9b11e46c5239cb48c32b28361d107a48b693cc74fc8e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g01"
+    },
+    "k24": {
+      "id": "k24",
+      "name": "Alma",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k24/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 543,
+      "tokens_out": 16,
+      "image_sha256": "da679ee106a554c3cdbc2619d16e3616b10823048f9cfd5198a706b4a2a49f6a",
+      "reasons": [],
+      "fix": "",
+      "label": "g01"
+    },
+    "k25": {
+      "id": "k25",
+      "name": "Will",
+      "job_id": "aijob-e00xwrhrkm1vphwh1w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g01/cards/k25/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 126,
+      "image_sha256": "0a386e5467e2c9b83a4270595b99a31c4ada0e9a626fc49a030e1703cf157601",
+      "reasons": [
+        "The subject is described as a 17-year-old teenager, but the illustration depicts a young child.",
+        "The prompt specifies 'playing with books', but the illustration shows the child looking at empanadas and does not include any books being used or played with."
+      ],
+      "fix": "Revise the prompt to specify a young child instead of a teenager, and explicitly state the child is interacting with books, e.g., 'A happy young child playing with books...'. Also, ensure books are visible and the child is actively engaged with them.",
+      "label": "g01"
+    },
+    "k26": {
+      "id": "k26",
+      "name": "Kara",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k26/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 161,
+      "image_sha256": "db43c7e05a6ba23b078da763e66a04a9553f9a1d63b68a528f2b3f80eeb3139a",
+      "reasons": [
+        "The subject is riding a horse, not playing with horse *toys* as requested.",
+        "The subject appears to be a child, not an 18-year-old teenager as requested."
+      ],
+      "fix": "Revise the prompt to specifically request a teenager (18 years old) playing *with* horse toys, not riding a horse. For example: 'Storybook scene: Children's storybook illustration. A happy 18-year-old teenager playing with horse toys, wearing a scarf in green, white and red, in front of the Colosseum in Rome. Nearby: a pizza on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g02"
+    },
+    "k27": {
+      "id": "k27",
+      "name": "Kate",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k27/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 71,
+      "image_sha256": "c641c271c6f6b35c10de9f2ee54314c3baf7c951a7edea196f480ffecdc5bba3",
+      "reasons": [
+        "There is a logo visible on the crate near the dumplings."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no markings on any objects in the scene, including crates or boxes'. Alternatively, add 'remove any logos or markings' to the 'must not show' list.",
+      "label": "g02"
+    },
+    "k28": {
+      "id": "k28",
+      "name": "Uma",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k28/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 544,
+      "tokens_out": 26,
+      "image_sha256": "83dd09c0f5a54867d930ec93d4fbe773fa9693776d8e15febc02fe194a96d263",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g02"
+    },
+    "k29": {
+      "id": "k29",
+      "name": "Adam",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k29/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 168,
+      "image_sha256": "6b44ce5a4adcf39adf37dd6c36bea07b0641cd5bdc6f482cf3375867bfd6f71a",
+      "reasons": [
+        "The child is not shown using beads. They are looking at a plate of food.",
+        "The prompt specifies hummus and pita, but the plate contains what appears to be a flatbread with orange segments and small green items."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is actively stringing or playing with beads, and to ensure the food on the plate is hummus and pita bread. For example: 'Storybook scene: Children's storybook illustration. A happy 12-year-old child *stringing beads* while sitting in front of the old stone walls of Jerusalem. Nearby: a plate of hummus and pita on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g02"
+    },
+    "k30": {
+      "id": "k30",
+      "name": "Leo",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k30/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 546,
+      "tokens_out": 131,
+      "image_sha256": "133091de7d67d0053b7ac7faa19c15124c79e5dc1d5de702ffeed732232ab600",
+      "reasons": [
+        "The character appears to be a child, but the prompt specifies an 18-year-old teenager.",
+        "There is a signature visible in the bottom right corner, which violates the 'Must not show' requirement of no logos or lettering."
+      ],
+      "fix": "Revise the prompt to explicitly state the character should be a teenager, and emphasize the absence of any signatures or markings. Specifically, add 'no signatures' to the 'Must not show' section. Also, clarify the age range to ensure the character's appearance aligns with an 18-year-old.",
+      "label": "g02"
+    },
+    "k31": {
+      "id": "k31",
+      "name": "Victor",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k31/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 143,
+      "image_sha256": "90c964bd174f54419073655bafecb4d2bda8a98336b589d35ecac04e824dd04b",
+      "reasons": [
+        "The child is not using an easel. The prompt specifically states 'a child using this gift: an easel'. There is an easel in the scene, but the child is not interacting with it."
+      ],
+      "fix": "Revise the prompt to explicitly state the child *must* be actively using the easel, for example: 'A happy 1-year-old child *painting at* an easel, wearing a scarf in red, white and blue, in front of the Statue of Liberty. Nearby: a burger with fries on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g02"
+    },
+    "k32": {
+      "id": "k32",
+      "name": "Leo",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k32/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 113,
+      "image_sha256": "f32994de4a2381f51cec6c799b597792cedf421072fbff38e73c256230544fdd",
+      "reasons": [
+        "The child is not using a magic kit. The prompt specifically states 'a child using this gift: a magic kit'.",
+        "The child appears much younger than 13 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state the child *must* be actively using items from a magic kit (e.g., doing a trick, holding a wand, having cards in their hand). Also, clarify the age to ensure the child appears to be 13 years old.",
+      "label": "g02"
+    },
+    "k33": {
+      "id": "k33",
+      "name": "Uma",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k33/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 118,
+      "image_sha256": "b99796bb6eac4b9dee77675b743792d33a7f417e3a53b82c7395ef483331d449",
+      "reasons": [
+        "The child appears much younger than 13 years old. The prompt specifies a 13-year-old teenager.",
+        "There are markings/symbols in the bottom right corner that appear to be lettering/logos, violating the 'Must not show' condition."
+      ],
+      "fix": "Revise the prompt to emphasize the age of the child, specifically requesting a teenager around 13 years old. Also, add 'no signatures' to the 'Must not show' list to prevent any markings resembling logos or lettering.",
+      "label": "g02"
+    },
+    "k34": {
+      "id": "k34",
+      "name": "Xara",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k34/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 547,
+      "tokens_out": 183,
+      "image_sha256": "8852657245790772019455b17560d7b7e66fb6f716d2f7fa1dcebaefc7a8193c",
+      "reasons": [
+        "The brief specifies a 17-year-old teenager, but the illustration depicts a child.",
+        "The brief states 'Must show: a child using this gift: a chess set', but the child is *looking* at the chess set, not actively using it (playing a game)."
+      ],
+      "fix": "Revise the prompt to explicitly request a 17-year-old teenager actively playing chess. For example: 'Storybook scene: Children's storybook illustration. A happy 17-year-old teenager *playing* a game of chess, wearing a scarf in red and white, in front of the snowy Matterhorn and a wooden chalet. Nearby: a pot of cheese fondue on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g02"
+    },
+    "k35": {
+      "id": "k35",
+      "name": "Ian",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k35/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 546,
+      "tokens_out": 117,
+      "image_sha256": "f17292e0ef0b4f3a53a008f9115c169b5a12a61affa8cef50483d9c7586a2db2",
+      "reasons": [
+        "The child is eating sausages, but is not shown using sewing patterns and fabric as requested in 'Must show'.",
+        "There is lettering on the child's clothing ('Golden Bootle') which violates 'Must not show'."
+      ],
+      "fix": "Revise the prompt to explicitly state the child *must* be actively engaged with sewing patterns and fabric (e.g., cutting fabric, pinning a pattern). Add 'no clothing with text' to the 'Must not show' section to prevent lettering on clothing.",
+      "label": "g02"
+    },
+    "k36": {
+      "id": "k36",
+      "name": "Yuki",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k36/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 547,
+      "tokens_out": 26,
+      "image_sha256": "ca1d1f333df2e3bbf93f6d6cd4a8d0f787718b328e9fdbc0f4fb3e7c0b98b59e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g02"
+    },
+    "k37": {
+      "id": "k37",
+      "name": "Paul",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k37/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 116,
+      "image_sha256": "b90fe85f4af3cc052748a8f6a69915f89fa93852fa79f0889e815177860f5c53",
+      "reasons": [
+        "The age of the child is not 15, it appears much younger.",
+        "The scarf is not clearly red and white, it's mostly red."
+      ],
+      "fix": "Refine the prompt to explicitly state the child's age as 15 years old and emphasize a distinct red and white scarf. For example: 'A happy 15-year-old teenager playing with a telescope, wearing a scarf that is clearly red and white, in front of Mount Fuji with pink cherry blossoms.'",
+      "label": "g02"
+    },
+    "k38": {
+      "id": "k38",
+      "name": "Isla",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k38/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 548,
+      "tokens_out": 26,
+      "image_sha256": "87346a07c91028fd1464671884c3c1b29e0e04e6ede2ac31c3ad9c2b65b7812d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g02"
+    },
+    "k39": {
+      "id": "k39",
+      "name": "Owen",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k39/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 124,
+      "image_sha256": "4eb99e355edc439a0a2c647f1953725b207cdee3abe0e5773bcd01258494616f",
+      "reasons": [
+        "The child is not actively *using* the craft kit, it's just nearby. The prompt specifically asks for the child to be using it.",
+        "There appears to be some illegible writing/signature in the bottom right corner, which violates the 'Must not show' rule regarding lettering/logos."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively engaging with the craft kit (e.g., 'a child happily building with a craft kit'). Also, add 'no signatures' to the 'Must not show' list.",
+      "label": "g02"
+    },
+    "k40": {
+      "id": "k40",
+      "name": "Peter",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k40/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 549,
+      "tokens_out": 98,
+      "image_sha256": "4e3621b388e6ed87c4b5ff00f2d79269937ff04c9d254f07056d1b2109509381",
+      "reasons": [
+        "The image contains lettering and logos on the bus, violating the 'Must not show' requirement.",
+        "The age of the child is not 17, it appears much younger."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no writing of any kind on the bus' and 'a 17-year-old teenager'. Consider adding 'teenager' to the negative prompt to reinforce the requirement.",
+      "label": "g02"
+    },
+    "k41": {
+      "id": "k41",
+      "name": "Uma",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k41/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 155,
+      "image_sha256": "c26f3757dec24a069f6f8e7b8081c00562e658e668ca1e2606f115cbc4f98f66",
+      "reasons": [
+        "The child in the image appears much younger than 15 years old. The prompt specifically requests a 15-year-old teenager.",
+        "The magic kit is not clearly visible. While the child is holding a glowing orb, it's not explicitly part of a 'magic kit' as described in the prompt.",
+        "The scarf is red and white, but does not include blue."
+      ],
+      "fix": "Revise the prompt to emphasize the age of the child and the visibility of the magic kit. Specifically, add 'a clearly visible magic kit with props' and 'a 15-year-old teenager'. Also, add 'a scarf with red, white, and blue stripes'.",
+      "label": "g02"
+    },
+    "k42": {
+      "id": "k42",
+      "name": "Seth",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k42/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 544,
+      "tokens_out": 26,
+      "image_sha256": "031efa9ed894da9ab726e35ae0f4e34810c0142ac4f0323cafce7f09a4020285",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g02"
+    },
+    "k43": {
+      "id": "k43",
+      "name": "Xara",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k43/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 543,
+      "tokens_out": 26,
+      "image_sha256": "f83c5dc0b9f568affcfef7ad4176816a480cdb785e7c62a715badbaa11d88f36",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g02"
+    },
+    "k44": {
+      "id": "k44",
+      "name": "Owen",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k44/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 548,
+      "tokens_out": 196,
+      "image_sha256": "8eefbc9b3a9521bd12e649c3ea38afc4a9f2215652b7d2a265e393fc2001f3d9",
+      "reasons": [
+        "The prompt specifies the child should be *playing with* the dollhouse, but the child is simply standing near it. The child isn't actively engaged with the dollhouse.",
+        "The prompt states the child is 16 years old, but the illustration depicts a much younger child."
+      ],
+      "fix": "Revise the prompt to emphasize the action of playing with the dollhouse. For example: 'A happy 16-year-old teenager *actively playing with* a dollhouse, arranging furniture inside, wearing a scarf in black, red and green, in front of a savanna with giraffes and acacia trees. Nearby: a bowl of roasted corn on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.' Also, adjust the age of the child in the prompt to match the illustration if the intention is to depict a younger child.",
+      "label": "g02"
+    },
+    "k45": {
+      "id": "k45",
+      "name": "Sam",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k45/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 154,
+      "image_sha256": "19aaa4c1f78de465239cba25ae5f25f41ecafc5fd740d113d0a9ac5444466bd7",
+      "reasons": [
+        "The age of the child is incorrect. The prompt specifies a 15-year-old teenager, but the illustration depicts a young child.",
+        "The scarf is red and white, but the illustration shows a red scarf with white stripes."
+      ],
+      "fix": "Revise the prompt to specify a young child if that is the desired outcome. Otherwise, adjust the prompt to 'A happy 15-year-old teenager playing with a tiara, wearing a scarf in red and white, in front of Machu Picchu in the mountains. Nearby: a bowl of corn and potatoes on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g02"
+    },
+    "k46": {
+      "id": "k46",
+      "name": "Alice",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k46/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 547,
+      "tokens_out": 157,
+      "image_sha256": "e7e1fe2db58310c38bff324c42f99ddcf0a4e5f7dfcdb1572e89dd1639402e27",
+      "reasons": [
+        "The character appears to be a child, not a 15-year-old teenager as specified in the prompt.",
+        "The character is wearing a red dress with white patterns, not a princess dress as requested.",
+        "The scarf is red and white, but it's not clearly visible if it's a prominent feature."
+      ],
+      "fix": "Revise the prompt to emphasize the age of the character (15-year-old teenager) and specifically request a princess dress. Add 'prominent' to the scarf description to ensure it's clearly visible. For example: 'A happy 15-year-old teenager playing with a princess dress, wearing a prominent scarf in red and white...'",
+      "label": "g02"
+    },
+    "k47": {
+      "id": "k47",
+      "name": "Fiona",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k47/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 542,
+      "tokens_out": 40,
+      "image_sha256": "ae73194a3225108186521fd442e19fcc771a76730fada8cea539011750545480",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. The child is using a jump rope, and there are no visible logos or lettering.",
+      "label": "g02"
+    },
+    "k48": {
+      "id": "k48",
+      "name": "Frank",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k48/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 547,
+      "tokens_out": 94,
+      "image_sha256": "660989ca0c006528b72150cb6016ffd2decd398350934a2ed3018daeae9853eb",
+      "reasons": [
+        "The subject is described as an 18-year-old teenager, but the illustration depicts a child.",
+        "The scarf is red and white, but not blue as specified."
+      ],
+      "fix": "Revise the prompt to specify a child instead of an 18-year-old teenager. Add 'with a red and white striped scarf' to the prompt to ensure the correct scarf colors.",
+      "label": "g02"
+    },
+    "k49": {
+      "id": "k49",
+      "name": "Tina",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k49/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 158,
+      "image_sha256": "c4d1d589e636a2b3e5e2714e1824e6987277b3e3553dd1d89c929596846c23f9",
+      "reasons": [
+        "There is lettering/a signature visible in the bottom right corner of the image.",
+        "The child appears to be *in* a sleeping bag, not *using* one as requested. 'Using' implies interaction with the bag, like playing with it open or pretending to camp."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures' and to clarify that the child should be actively playing *with* the sleeping bag, not inside it. For example: 'Storybook scene... A happy 1-year-old child playing *with* a sleeping bag, perhaps pretending to camp or using it as a fort, wearing a scarf... No text, no letters, no logos, no signatures.'",
+      "label": "g02"
+    },
+    "k50": {
+      "id": "k50",
+      "name": "Uma",
+      "job_id": "aijob-e00trkfw77ynyhagdw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g02/cards/k50/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 130,
+      "image_sha256": "deae174189bbddc0f4b05336df73f8b82b24d991df2da6214107d24bea68c692",
+      "reasons": [
+        "The child is *in* a sleeping bag, but not actively *using* it in a playful way. The prompt asks for the child 'playing with' the sleeping bag, implying interaction, not just being inside it.",
+        "There is a signature visible in the bottom right corner, which is a logo."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively playing *with* the sleeping bag, perhaps unrolling it, pretending it's a fort, or using it as a prop. Add 'no signatures' to the 'Must not show' list.",
+      "label": "g02"
+    },
+    "k76": {
+      "id": "k76",
+      "name": "Seth",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k76/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 542,
+      "tokens_out": 26,
+      "image_sha256": "3672570157f3878e96de6a3fe840aed8987a21ed75e3af767fcabc2f6f9a8422",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g04"
+    },
+    "k77": {
+      "id": "k77",
+      "name": "Iris",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k77/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 542,
+      "tokens_out": 26,
+      "image_sha256": "7ec8764153d51e05a98feec488a15e1d8328b45856eda163c6f43349658dbf52",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g04"
+    },
+    "k78": {
+      "id": "k78",
+      "name": "Mia",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k78/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 543,
+      "tokens_out": 26,
+      "image_sha256": "275c8feabfa602f3b288d15f765419c1a786ad8a49c3c0bfc74c993d6236d4c1",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g04"
+    },
+    "k79": {
+      "id": "k79",
+      "name": "Paul",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k79/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 101,
+      "image_sha256": "3fb986d6b76fc565ac1cca36787b12b1d46d52a5d63abb77fa190b12914f47b7",
+      "reasons": [
+        "The child is not playing with a soccer ball. They are reaching towards a plate of pita bread.",
+        "There is a signature/logo in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state the child *must* be actively playing with the soccer ball (e.g., kicking, dribbling, holding). Also, add 'no signatures' to the 'Must not show' list.",
+      "label": "g04"
+    },
+    "k80": {
+      "id": "k80",
+      "name": "Emma",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k80/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 146,
+      "image_sha256": "3b8f0bee0e024431dbfa821a7046140f94f511146c97cca7c7b57e024833adfd",
+      "reasons": [
+        "The prompt specifies the child should be *playing with books*, but the illustration shows the child standing near a bowl of olives and feta, with no books visible or being interacted with.",
+        "The age is specified as 13, but the child appears much younger."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is actively engaged with books, for example: 'A happy 13-year-old teenager *reading and enjoying* books, wearing a scarf in blue and white, in front of white houses with blue domes on Santorini. Nearby: a bowl of olives and feta on a small table.' Also, emphasize the teenage appearance.",
+      "label": "g04"
+    },
+    "k81": {
+      "id": "k81",
+      "name": "Riley",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k81/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 192,
+      "image_sha256": "5f349078237403630fb7fd808212b8237234fe6a207c831fcc7a5cdfe317d2a1",
+      "reasons": [
+        "The child in the image appears to be much younger than 14 years old. The prompt specifically requests a 14-year-old teenager.",
+        "The child is jumping *near* the trampoline, but not actively *using* it in the sense of bouncing on it. They are mid-air, but not engaged with the trampoline itself."
+      ],
+      "fix": "Revise the prompt to emphasize the teenager's age and to explicitly state they should be bouncing *on* the trampoline. For example: 'Storybook scene: Children's storybook illustration. A happy 14-year-old teenager bouncing on a trampoline, wearing a scarf in red, white and blue, in front of the Statue of Liberty. Nearby: a burger with fries on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g04"
+    },
+    "k82": {
+      "id": "k82",
+      "name": "Eva",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k82/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 115,
+      "image_sha256": "657bffd7a8cfd96be69416dab21596251da016f5b1b208aa057548a98768edbb",
+      "reasons": [
+        "The subject is described as a 17-year-old teenager, but the illustration depicts a child.",
+        "The scarf colors are saffron, white, and green, but the scarf in the illustration is orange, white, and red."
+      ],
+      "fix": "Revise the prompt to specify a child if that is the desired subject. Clarify the scarf colors to be saffron, white, and green. Also, ensure the child is actively *playing* with the helicopter, not just looking at it.",
+      "label": "g04"
+    },
+    "k83": {
+      "id": "k83",
+      "name": "Henry",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k83/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 183,
+      "image_sha256": "a79bb25f830c64faf70dc4420819837d92c386b74f2b4b9e97cc5de90e46a3ff",
+      "reasons": [
+        "The child is interacting with beads and noodles, but it's not clear they are *using* a jewelry making kit. The prompt specifically asks for the child to be using the kit.",
+        "The age of the child appears to be much younger than 14 years old."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively *making* jewelry with the kit, and specify details to ensure the child appears to be 14 years old. For example: 'A 14-year-old teenager intently focused on stringing beads onto a necklace with a jewelry making kit, wearing a scarf in red, white and blue, in front of a golden Thai temple. Nearby: a plate of noodles on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g04"
+    },
+    "k84": {
+      "id": "k84",
+      "name": "Yara",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k84/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 60,
+      "image_sha256": "b5599ed78f6e8999867bd49d5064202d3211120f1c4ec3194c4d86e5b60b1688",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image."
+      ],
+      "fix": "Regenerate the image and explicitly state 'no signature' or 'no logos' in the prompt to ensure it is not included.",
+      "label": "g04"
+    },
+    "k85": {
+      "id": "k85",
+      "name": "Kara",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k85/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 543,
+      "tokens_out": 26,
+      "image_sha256": "e8db32da0e9a9e41b7e7629aa3108f26cec63edf9a6e866397c44675be2f13d0",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g04"
+    },
+    "k86": {
+      "id": "k86",
+      "name": "Zoe",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k86/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 189,
+      "image_sha256": "612097440fb1d437770b031bd52e4394ff87f05c231fbf5766bbac8d41eeb1e5",
+      "reasons": [
+        "The child is not *using* a star chart, they are simply standing near a large star and a small star chart on the table. The prompt specifically asks for the child to be *using* the star chart.",
+        "There is lettering/a signature in the bottom left corner of the image."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively looking at and pointing to constellations on the star chart. Add 'no signatures' to the 'Must not show' section. For example: 'A happy 7-year-old child *actively using* a star chart, pointing at constellations, wearing a scarf in blue, white and red, in front of the Eiffel Tower in Paris. Nearby: a basket of croissants on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos, no signatures.'",
+      "label": "g04"
+    },
+    "k87": {
+      "id": "k87",
+      "name": "Alex",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k87/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 89,
+      "image_sha256": "584f899e7b56ab66bfe5b8ce2ac77d04e252c571abd26b9fd1f96a00a954a8cc",
+      "reasons": [
+        "The child is *with* the car, but not actively *using* it (driving, controlling it with the remote).",
+        "There is a logo/signature in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to specifically state the child is actively controlling the car with a remote. Add 'no signatures' to the 'Must not show' section.",
+      "label": "g04"
+    },
+    "k88": {
+      "id": "k88",
+      "name": "Quinn",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k88/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 159,
+      "image_sha256": "5186229b58bececcd4bb0587c9acf60ec29aa95159b48911a96a1e7b2c179390",
+      "reasons": [
+        "The character appears to be a child, not a 17-year-old teenager as specified in the prompt.",
+        "The scarf is green and yellow, but doesn't appear prominently or as a key element of the image.",
+        "The character's age is significantly off from the prompt's request for a 17-year-old."
+      ],
+      "fix": "Revise the prompt to specifically emphasize the teenager's age and features. Add 'a 17-year-old teenager with youthful features' to the prompt. Also, emphasize the scarf as a key element: 'a brightly colored green and yellow scarf prominently displayed'. Consider adding 'teenager' to the 'Must show' section.",
+      "label": "g04"
+    },
+    "k89": {
+      "id": "k89",
+      "name": "Tara",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k89/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 142,
+      "image_sha256": "7bd2bdf9cee3ebbd0a593e5f7e6848433549487fd85bca7f943c79d9e4c3a6f7",
+      "reasons": [
+        "The child is near the speakers, but isn't actively *using* them. They are not interacting with the speakers in a way that demonstrates play or use.",
+        "The child's scarf does not match the requested colors (green, white, and red). It appears to be primarily red and white."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively interacting with the speakers (e.g., 'reaching for the speakers', 'dancing to music from the speakers', 'pressing a button on the speakers'). Also, specify the scarf colors more clearly: 'wearing a scarf with green, white, and red stripes'.",
+      "label": "g04"
+    },
+    "k90": {
+      "id": "k90",
+      "name": "Gina",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k90/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 551,
+      "tokens_out": 156,
+      "image_sha256": "1b1bd4a97aa73ee03132c10efb321206e9546930313f13fb2022b0c2f8264006",
+      "reasons": [
+        "The image does not show a karaoke machine. The prompt specifically requests a child *playing with* a karaoke machine.",
+        "The child appears much younger than 13 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is interacting with a karaoke machine, and adjust the age description to be more accurate. For example: 'A happy 13-year-old teenager singing into a karaoke machine, wearing a scarf in red, white and blue, in front of Big Ben and a red double-decker bus. Nearby: a pot of tea and scones on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g04"
+    },
+    "k91": {
+      "id": "k91",
+      "name": "Ian",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k91/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 85,
+      "image_sha256": "7a3e430b131a9c7af057c9a16d57bf12c0b719f64e29658d4495822a0bac0eb5",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which is lettering and therefore violates the 'Must not show' condition."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures' or 'no artist marks' in the 'Must not show' section. Alternatively, instruct the model to generate an image without any signatures or artist marks.",
+      "label": "g04"
+    },
+    "k92": {
+      "id": "k92",
+      "name": "Hugo",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k92/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 87,
+      "image_sha256": "ff6e497ae8b9e7be9bdf1546f1b5a3c2438528b756d1a7ec4266314248707057",
+      "reasons": [
+        "The child is not using a star chart. They are simply standing near one.",
+        "The scarf is red and yellow, but it's a red and white pattern in the image."
+      ],
+      "fix": "Revise the prompt to specifically state the child is actively looking at or pointing to the star chart. Add 'red and yellow striped' to the scarf description.",
+      "label": "g04"
+    },
+    "k93": {
+      "id": "k93",
+      "name": "Charlie",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k93/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 159,
+      "image_sha256": "af763a4be064f9bcad746cb86812e41ff8f20128692a5ea845f8819691fc98a0",
+      "reasons": [
+        "The illustration does not show a stable playset, as required by 'Must show: a child using this gift: a stable playset.' It shows a child with meat pies in front of the Sydney Opera House."
+      ],
+      "fix": "Revise the prompt to explicitly include a stable playset being used by the child. For example: 'Storybook scene: Children's storybook illustration. A happy 9-year-old child playing *with a stable playset* wearing a scarf in blue, white and red, in front of the Sydney Opera House. Nearby: a plate of meat pies on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g04"
+    },
+    "k94": {
+      "id": "k94",
+      "name": "Leo",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k94/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 547,
+      "tokens_out": 40,
+      "image_sha256": "ed7fc65ce71e7a61ee7397d5b99a397a37c802db3195f25bc6048fddaa0e9e20",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. The child is using a chess set, and there are no letters or logos present.",
+      "label": "g04"
+    },
+    "k95": {
+      "id": "k95",
+      "name": "Xara",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k95/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 120,
+      "image_sha256": "d7d19774e306412981f3df335e5f7f6f8e04c8112fee37fcad2b9764ad45da41",
+      "reasons": [
+        "The child is *near* camping gear, but not actively *using* it. The prompt specifically requests the child 'using' the gear.",
+        "There appears to be lettering/a signature in the bottom left corner of the image, violating the 'Must not show' requirement."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively engaging with the camping gear (e.g., setting up a tent, looking through binoculars, using a flashlight). Add 'no signatures' to the 'Must not show' list.",
+      "label": "g04"
+    },
+    "k96": {
+      "id": "k96",
+      "name": "Henry",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k96/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 546,
+      "tokens_out": 127,
+      "image_sha256": "24585b07e6d655a89063075ca27b463c22ef19bff0f6f5a76a835e21ae81efeb",
+      "reasons": [
+        "The child is interacting with pancakes *inside* the tackle box, not *using* the tackle box as intended (e.g., opening it, looking inside, carrying it).",
+        "There appears to be lettering/a logo on the tackle box itself."
+      ],
+      "fix": "Revise the prompt to specifically state the child should be actively using the tackle box in a way that demonstrates its function (opening, closing, looking inside, etc.). Also, add 'no visible branding' to the 'must not show' section to avoid logos on the tackle box.",
+      "label": "g04"
+    },
+    "k97": {
+      "id": "k97",
+      "name": "Ian",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k97/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 184,
+      "image_sha256": "dbac87206185a9faa3d77981f4e4b9d29ee828989234da4003b3aef622182287",
+      "reasons": [
+        "The subject is a child, not a 17-year-old teenager as specified in the prompt.",
+        "The scarf is red and white, but it's not clearly visible in the image.",
+        "The background is Cappadocia, but it's not very distinct or recognizable as such."
+      ],
+      "fix": "Revise the prompt to specifically request a child, emphasize the visibility of the red and white scarf, and add more detail to the background to clearly depict the landscape of Cappadocia. For example: 'Storybook scene: Children's storybook illustration. A happy child playing with a telescope, wearing a prominent red and white scarf, in front of the unique rock formations of Cappadocia. Nearby: a plate of baklava on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g04"
+    },
+    "k98": {
+      "id": "k98",
+      "name": "Caleb",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k98/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 544,
+      "tokens_out": 16,
+      "image_sha256": "7296ed1578b72e18cb11b89f02763672728a72c1982e42b14692f9087876889d",
+      "reasons": [],
+      "fix": "",
+      "label": "g04"
+    },
+    "k99": {
+      "id": "k99",
+      "name": "Brooke",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k99/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 173,
+      "image_sha256": "a4c5fd7c6ba80c58f5bd6def1cd39e6d0eced9f0d3fb4377488720bfe9fa70c0",
+      "reasons": [
+        "The age of the child is incorrect. The prompt specifies a 15-year-old teenager, but the illustration depicts a much younger child.",
+        "The child is not clearly 'playing' with the train set, they are simply looking at it. More active engagement is needed.",
+        "There is a logo in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be actively playing with the train set (e.g., pushing it, making train sounds). Change '15-year-old teenager' to 'teenager' to allow for some flexibility in age, but ensure the child looks older than in the current image. Add 'no signatures' to the 'Must not show' list to prevent the logo from appearing.",
+      "label": "g04"
+    },
+    "k100": {
+      "id": "k100",
+      "name": "Victor",
+      "job_id": "aijob-e00xe3sw8sngxgxb9d",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g04/cards/k100/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 141,
+      "image_sha256": "a3b84c886aaf38503b20c44e32a785505d9714773296bef059fe8382cd8ec92e",
+      "reasons": [
+        "The planetarium is not shown in the illustration.",
+        "The child is holding a plate of empanadas, not using a planetarium."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be *actively using* the planetarium, and remove the mention of empanadas. For example: 'Children's storybook illustration. A happy 7-year-old child playing *with and looking into* a planetarium, wearing a scarf in light blue and white, in front of the Iguazu waterfalls. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g04"
+    },
+    "k51": {
+      "id": "k51",
+      "name": "Quinn",
+      "job_id": "aijob-e00hjyjce6jgp549rp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k51/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 146,
+      "image_sha256": "b70fa30050b8420c1e6fb848441c1c748fb912404c2d0dea040dd1c03a84497e",
+      "reasons": [
+        "The subject is described as a 17-year-old teenager, but the illustration depicts a child and a smaller child.",
+        "The prompt asks for 'a child using this gift: a telescope', but the image shows a teenager holding the telescope and a child near a pizza. It's not clear the child is *using* the telescope."
+      ],
+      "fix": "Refine the prompt to specify the age of the child more accurately (e.g., 'a 17-year-old teenager') and emphasize the child actively using the telescope (e.g., 'a 17-year-old teenager looking through a telescope').",
+      "label": "g03"
+    },
+    "k52": {
+      "id": "k52",
+      "name": "Alex",
+      "job_id": "aijob-e00hjyjce6jgp549rp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k52/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 137,
+      "image_sha256": "9edf10871ed4a393c23e64a9fdcbd0ba3eb89234cc6de1ce87afe79bfaef6039",
+      "reasons": [
+        "The child is not shown using comic books. The prompt specifically states 'a child playing with comic books'. The child is simply standing near dumplings and the Great Wall."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is actively engaged with the comic books, for example: 'A happy 5-year-old child *reading* comic books, wearing a scarf in red and gold, in front of the Great Wall of China on green hills. Nearby: a basket of dumplings on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g03"
+    },
+    "k53": {
+      "id": "k53",
+      "name": "Tina",
+      "job_id": "aijob-e00hjyjce6jgp549rp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k53/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 201,
+      "image_sha256": "834b39615e641a23cf3645cff3716c0157a9ee55a44cdc2aaaa9f1dbedadf31b",
+      "reasons": [
+        "The prompt specifies 'baking supplies' but the image shows dates, which are not baking supplies. The child is interacting with dates, not baking ingredients like flour, sugar, or a mixing bowl.",
+        "The prompt specifies a 17-year-old teenager, but the image depicts a child."
+      ],
+      "fix": "Revise the prompt to specifically request baking supplies (e.g., a bowl, whisk, flour) and adjust the age to accurately reflect a 17-year-old. For example: 'Storybook scene: Children's storybook illustration. A happy 17-year-old teenager playing with baking supplies (bowl, whisk, flour), wearing a scarf in red, white and black, in front of the pyramids of Giza. Nearby: a bowl of dates on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g03"
+    },
+    "k54": {
+      "id": "k54",
+      "name": "Noah",
+      "job_id": "aijob-e00hjyjce6jgp549rp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k54/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 141,
+      "image_sha256": "c083edbce0d989efe69d813b8b2fddb4f3bce45565c4f49dce09cbe9b8bcc3b8",
+      "reasons": [
+        "The child appears to be much younger than 13 years old. The prompt specifies a 13-year-old teenager.",
+        "The scarf is red and white, not blue and white as specified in the prompt."
+      ],
+      "fix": "Revise the prompt to explicitly state the child's age as 13 and to ensure the scarf is blue and white. Consider adding 'teenager' to the prompt to reinforce the age requirement. For example: 'A happy 13-year-old teenager playing with a microscope, wearing a scarf in blue and white, in front of the old stone walls of Jerusalem...'",
+      "label": "g03"
+    },
+    "k55": {
+      "id": "k55",
+      "name": "Adam",
+      "job_id": "aijob-e00hjyjce6jgp549rp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k55/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 116,
+      "image_sha256": "d305301a29b9dad2dae1f0e13acd30569612b76b472118b6eff4d796e7a11b7e",
+      "reasons": [
+        "The child is standing *with* the unicorns, but not actively *playing with* them. The prompt specifically asks for the child 'using' the gift of unicorns, implying interaction.",
+        "The child appears younger than 12 years old."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively interacting with the unicorns \u2013 perhaps riding one, offering it a treat, or leading it by the reins. Also, specify the child's age more clearly, or ask for a more mature appearance.",
+      "label": "g03"
+    },
+    "k56": {
+      "id": "k56",
+      "name": "Xara",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k56/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 539,
+      "tokens_out": 108,
+      "image_sha256": "ec6af4736031d7741c90cc7788ef6715f790e53eb56037aae172c9824562e56a",
+      "reasons": [
+        "The subject is a child, not a 16-year-old teenager.",
+        "The scarf is red and white, but does not include blue.",
+        "The child is not *playing* with the dinosaurs, they are simply standing near them."
+      ],
+      "fix": "Revise the prompt to specify a child instead of a teenager. Add 'with blue' to the scarf description. Add 'playing with' to the description of the child and dinosaurs to ensure interaction.",
+      "label": "g03-resume"
+    },
+    "k57": {
+      "id": "k57",
+      "name": "Xander",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k57/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 544,
+      "tokens_out": 26,
+      "image_sha256": "be81245b1f18d6177404428792ea363b5c2ae7b98af9653376f4350df1e80fd2",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g03-resume"
+    },
+    "k58": {
+      "id": "k58",
+      "name": "Tina",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k58/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 103,
+      "image_sha256": "9bdb26dd2b4753963b4a86cc3c6fb778152f44355d42824722691eda9797a457",
+      "reasons": [
+        "The subject is a child, not a 17-year-old teenager as specified in the prompt.",
+        "The scarf is red and white, but does not include blue as requested."
+      ],
+      "fix": "Revise the prompt to specifically request a 17-year-old teenager and ensure the scarf includes red, white, *and* blue. Consider adding 'teenager' to the negative prompt to avoid a child being generated.",
+      "label": "g03-resume"
+    },
+    "k59": {
+      "id": "k59",
+      "name": "Zoe",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k59/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 547,
+      "tokens_out": 239,
+      "image_sha256": "41fb0698ca268ad613a49952e9896049607ac0fd6a33f8ea79a6db01d4abbbed",
+      "reasons": [
+        "The child appears to be much younger than 15 years old. The prompt specifies a 15-year-old teenager.",
+        "The child is 'playing with' the ballet outfit, but isn't actively *using* it as requested in 'Must show: a child using this gift: a ballet outfit.' They are holding it, but not dancing or otherwise actively using it."
+      ],
+      "fix": "Revise the prompt to emphasize the age of the child and to specify that the child should be actively dancing or practicing ballet while wearing the outfit. For example: 'Storybook scene: Children's storybook illustration. A happy 15-year-old teenager *dancing* in a ballet outfit, wearing a scarf in red and white, in front of the snowy Matterhorn and a wooden chalet. Nearby: a pot of cheese fondue on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos. Must show: a 15-year-old child *actively using* a ballet outfit. Must not show: lettering or logos.'",
+      "label": "g03-resume"
+    },
+    "k60": {
+      "id": "k60",
+      "name": "Iris",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k60/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 112,
+      "image_sha256": "b8b294cf2741dbf882b5c7c38004a72c3a164d15ad4cdd5e90271e1d64b2f537",
+      "reasons": [
+        "The person in the illustration appears to be a child, not an 18-year-old teenager as specified in the prompt.",
+        "The person is wearing a scarf, but the colors are not clearly green, gold, and red as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state the age of the person as 'an 18-year-old teenager' and emphasize the scarf colors: 'wearing a scarf with distinct green, gold, and red sections'.",
+      "label": "g03-resume"
+    },
+    "k61": {
+      "id": "k61",
+      "name": "Frank",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k61/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 197,
+      "image_sha256": "a0b4e8bd4d394b51dff747196df62795302bc5fcc3748ce3826888389b1f04b6",
+      "reasons": [
+        "The subject is described as an 18-year-old teenager, but the illustration depicts a child.",
+        "The child is near puzzles, but not actively *using* them as requested. They are simply present.",
+        "There is a signature visible in the bottom right corner, which is a logo."
+      ],
+      "fix": "Revise the prompt to explicitly state the age of the child and emphasize the action of playing with the puzzles. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: Children's storybook illustration. A happy 18-year-old teenager actively playing with puzzles, wearing a scarf in blue, white and red, in front of the Eiffel Tower in Paris. Nearby: a basket of croissants on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos, no signatures.'",
+      "label": "g03-resume"
+    },
+    "k62": {
+      "id": "k62",
+      "name": "Ethan",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k62/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 90,
+      "image_sha256": "51a5e6b78b8e71bf0a52862c3347dcd0c0426647875acde48a86b14bdd649304",
+      "reasons": [
+        "The subject is described as a 16-year-old teenager, but the illustration depicts a child."
+      ],
+      "fix": "Revise the prompt to specify the age of the child more accurately. For example, change 'a happy 16-year-old teenager' to 'a happy child' or 'a young girl' to better align with the visual representation.",
+      "label": "g03-resume"
+    },
+    "k63": {
+      "id": "k63",
+      "name": "Zara",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k63/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 201,
+      "image_sha256": "66567aea65a9924a8fa93d63419b7a9e01e1171df1259ae5dafd992b31f9f11f",
+      "reasons": [
+        "The child is holding sticks, but it's not clear they are *musical* instruments. The prompt specifically requests 'musical instruments'.",
+        "The scarf is green and red, not green and yellow as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state the type of musical instruments (e.g., 'playing a small drum and holding a recorder') and correct the scarf color to 'green and yellow'. For example: 'Storybook scene: Children's storybook illustration. A happy 7-year-old child playing a small drum and holding a recorder, wearing a scarf in green and yellow, in front of the Sugarloaf Mountain in Rio. Nearby: a bowl of tropical fruit on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos. Must show: a child using this gift: musical instruments. Must not show: lettering or logos.'",
+      "label": "g03-resume"
+    },
+    "k64": {
+      "id": "k64",
+      "name": "Daisy",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k64/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 543,
+      "tokens_out": 161,
+      "image_sha256": "eff48aa240d987da7fa46b330d8813bbe9d42c309ab18c638485bdd0a649bb82",
+      "reasons": [
+        "The child appears to be significantly younger than 13 years old. The prompt specified a 13-year-old teenager.",
+        "The child is wearing a scarf in green, white and red, but it's not clearly visible in the image.",
+        "There is a signature visible in the bottom right corner, which is a logo and therefore violates the 'Must not show' condition."
+      ],
+      "fix": "Revise the prompt to emphasize the age of the child (e.g., 'a 13-year-old teenager with the physical characteristics of a 13-year-old'). Add 'clearly visible scarf' to the prompt. Add 'no signatures' to the 'Must not show' list.",
+      "label": "g03-resume"
+    },
+    "k65": {
+      "id": "k65",
+      "name": "Kate",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k65/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 549,
+      "tokens_out": 96,
+      "image_sha256": "162a838ab15b6c342abf25185e7181ad0af79509f8a38840796805b6d4dc0266",
+      "reasons": [
+        "The child is wearing sneakers, not dance shoes as required by the 'Must show' criteria."
+      ],
+      "fix": "Revise the prompt to explicitly state the child must be wearing dance shoes, and specify the style of dance shoes (e.g., ballet shoes, tap shoes) to avoid ambiguity. For example: 'A happy 13-year-old teenager *wearing ballet shoes* playing...'",
+      "label": "g03-resume"
+    },
+    "k66": {
+      "id": "k66",
+      "name": "Nora",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k66/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 233,
+      "image_sha256": "eb9408a54bece3a7a808679d90149ba79f970edc721cfb13b4f8077adadf5852",
+      "reasons": [
+        "The illustration does not show a dollhouse, despite the prompt explicitly requiring it. The child is interacting with windmills and pancakes, but not a dollhouse.",
+        "The age of the child in the illustration appears much younger than the specified 15 years old."
+      ],
+      "fix": "Revise the prompt to specifically state the child is *playing with* a dollhouse. Add 'dollhouse' to the 'Must show' list. Also, add 'a 15-year-old teenager' to the prompt to ensure the correct age is depicted. For example: 'Storybook scene: Children's storybook illustration. A happy 15-year-old teenager playing with a dollhouse, wearing a scarf in red, white and blue, in front of windmills beside a tulip field. Nearby: a stack of small pancakes on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos. Must show: a 15-year-old teenager playing with a dollhouse. Must not show: lettering or logos.'",
+      "label": "g03-resume"
+    },
+    "k67": {
+      "id": "k67",
+      "name": "Xander",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k67/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 181,
+      "image_sha256": "2471aed7aae7a2431f1aff01d0b8cd95da36d31860e07b1b5d240f03298744ae",
+      "reasons": [
+        "The character appears to be a child, not a 17-year-old teenager as specified in the prompt.",
+        "The scarf is red and yellow, but doesn't appear prominently or as a key element of the image.",
+        "The child is playing chess, but the prompt specifically asks for a 17-year-old teenager."
+      ],
+      "fix": "Revise the prompt to emphasize the age of the character: 'Storybook scene: Children's storybook illustration. A happy 17-year-old teenager playing with a chess set, wearing a *prominent* scarf in red and yellow, in front of the Sagrada Familia in Barcelona. Nearby: a pan of paella on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g03-resume"
+    },
+    "k68": {
+      "id": "k68",
+      "name": "Mia",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k68/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 543,
+      "tokens_out": 26,
+      "image_sha256": "bdd9b239aed7e0e118e7ab8c0d2db27cdf19e6e3e5b806f145a87235f0bdb479",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g03-resume"
+    },
+    "k69": {
+      "id": "k69",
+      "name": "Peter",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k69/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 548,
+      "tokens_out": 26,
+      "image_sha256": "03744bb365ade63607aa924d0d74ecb0ccf875c7631eb67804b91e8429124582",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g03-resume"
+    },
+    "k70": {
+      "id": "k70",
+      "name": "Brooke",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k70/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 543,
+      "tokens_out": 26,
+      "image_sha256": "00809ee6d1efac50c1db7e325e8957fce6eb6957256b9e642d3a7b55a1f81d18",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief.",
+      "label": "g03-resume"
+    },
+    "k71": {
+      "id": "k71",
+      "name": "Hannah",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k71/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 546,
+      "tokens_out": 180,
+      "image_sha256": "05adf1e6a9612fed358e7ffd5800631e0f9ce1f6e979802def82e0caf8b2d452",
+      "reasons": [
+        "The child is painting, not using a sewing kit as requested.",
+        "There is a stack of pancakes on a board, but also a stack on a small table as described in the prompt."
+      ],
+      "fix": "Revise the prompt to specifically request the child to be using a sewing kit, and remove the redundant request for pancakes on a small table. For example: 'Storybook scene: Children's storybook illustration. A happy 4-year-old child playing with a sewing kit, wearing a scarf in red and white, in front of snowy pine forests and a frozen lake. Nearby: a stack of pancakes with maple syrup. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos. Must show: a child using a sewing kit. Must not show: lettering or logos.'",
+      "label": "g03-resume"
+    },
+    "k72": {
+      "id": "k72",
+      "name": "Seth",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k72/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 163,
+      "image_sha256": "db96ee6d2b4bd38cc89a3c5b5c5704ee23f83e504114d98f3459ecf77f31559b",
+      "reasons": [
+        "The child is not using a sewing kit. They are standing near a plate of baklava and holding a piece of fabric, but there is no visible sewing kit or evidence of sewing.",
+        "The child is wearing a hat, not a scarf in red and white as specified."
+      ],
+      "fix": "Revise the prompt to explicitly state the child *must* be actively using a sewing kit (e.g., sewing a piece of fabric, holding a needle and thread). Also, change 'scarf' to 'hat' or specify a scarf is also present. For example: 'A happy 9-year-old child actively using a sewing kit, wearing a hat in red and white, in front of hot air balloons over Cappadocia.'",
+      "label": "g03-resume"
+    },
+    "k73": {
+      "id": "k73",
+      "name": "Mia",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k73/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 545,
+      "tokens_out": 166,
+      "image_sha256": "39e7b712076d5145ee701b655767f7cf1b01b848d8eb10c83be966fa00e9f13e",
+      "reasons": [
+        "The child in the image appears to be much younger than 14 years old. The prompt specifically requests a 14-year-old teenager."
+      ],
+      "fix": "Revise the prompt to emphasize the age of the child. For example: 'Storybook scene: Children's storybook illustration. A happy 14-year-old teenager playing with a tiara, wearing a scarf in red, white and blue, in front of a fjord with colorful wooden houses. The teenager should have the physical characteristics of a 14-year-old (height, build, facial features). Nearby: a plate of waffles on a small table. Warm vibrant colors, whimsical picture-book style. No text, no letters, no logos.'",
+      "label": "g03-resume"
+    },
+    "k74": {
+      "id": "k74",
+      "name": "Henry",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k74/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 112,
+      "image_sha256": "ce97f00c4d1236887349c3dff15901232bea107474f650afc2f7b288b76b11fd",
+      "reasons": [
+        "There is a logo in the bottom right corner of the image.",
+        "The child is *holding* a wand, but not actively *using* it (e.g., casting a spell, pointing it at something with intent)."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures or watermarks' to avoid the logo. Also, add 'actively using the fairy wand' to the prompt to ensure the child is engaged with the wand, not just holding it.",
+      "label": "g03-resume"
+    },
+    "k75": {
+      "id": "k75",
+      "name": "Noah",
+      "job_id": "aijob-e00r3v9badc1wcntdq",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k75/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 544,
+      "tokens_out": 143,
+      "image_sha256": "7c7d15835b1378c2eac027e43bc4736805c535d2f45e25d60bd8edc34ae3877d",
+      "reasons": [
+        "The character appears to be a child, not a 17-year-old teenager as specified in the prompt.",
+        "There is lettering visible in the background, violating the 'Must not show' condition.",
+        "The character is holding a fishing *rod*, not interacting with a fishing *guide* as requested."
+      ],
+      "fix": "Revise the prompt to specifically request a 17-year-old teenager, emphasize interaction with a fishing guide (a person), and explicitly state 'no writing or text of any kind' to avoid lettering in the background. Consider adding 'a person' to the 'fishing guide' description to clarify.",
+      "label": "g03-resume"
+    }
+  },
+  "outcome": "acceptance_rate_below_minimum",
+  "started_at": "2026-12-21T09:12:39.645974+00:00",
+  "finished_at": "2026-12-21T09:48:32.641726+00:00",
+  "before": [
+    "k51",
+    "k52",
+    "k53",
+    "k54",
+    "k55"
+  ],
+  "interrupt": "g03",
+  "records": 200,
+  "limits": {
+    "budget_usd": 4.0,
+    "deadline_minutes": 120,
+    "min_pass_rate": 0.3,
+    "spot_rate": 0.85,
+    "judge_price": {
+      "input_per_m": 0.1,
+      "output_per_m": 0.3
+    }
+  }
+}

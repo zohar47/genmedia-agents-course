@@ -1,0 +1,131 @@
+{
+  "first": {
+    "k51": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k51/illustration.png",
+      "last_modified": "2026-12-21T09:29:38+00:00",
+      "sha256": "b70fa30050b8420c1e6fb848441c1c748fb912404c2d0dea040dd1c03a84497e"
+    },
+    "k52": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k52/illustration.png",
+      "last_modified": "2026-12-21T09:29:39+00:00",
+      "sha256": "9edf10871ed4a393c23e64a9fdcbd0ba3eb89234cc6de1ce87afe79bfaef6039"
+    },
+    "k53": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k53/illustration.png",
+      "last_modified": "2026-12-21T09:29:40+00:00",
+      "sha256": "834b39615e641a23cf3645cff3716c0157a9ee55a44cdc2aaaa9f1dbedadf31b"
+    },
+    "k54": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k54/illustration.png",
+      "last_modified": "2026-12-21T09:29:41+00:00",
+      "sha256": "c083edbce0d989efe69d813b8b2fddb4f3bce45565c4f49dce09cbe9b8bcc3b8"
+    },
+    "k55": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03/cards/k55/illustration.png",
+      "last_modified": "2026-12-21T09:29:41+00:00",
+      "sha256": "d305301a29b9dad2dae1f0e13acd30569612b76b472118b6eff4d796e7a11b7e"
+    }
+  },
+  "resume": {
+    "k56": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k56/illustration.png",
+      "last_modified": "2026-12-21T09:37:36+00:00",
+      "sha256": "ec6af4736031d7741c90cc7788ef6715f790e53eb56037aae172c9824562e56a"
+    },
+    "k57": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k57/illustration.png",
+      "last_modified": "2026-12-21T09:37:37+00:00",
+      "sha256": "be81245b1f18d6177404428792ea363b5c2ae7b98af9653376f4350df1e80fd2"
+    },
+    "k58": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k58/illustration.png",
+      "last_modified": "2026-12-21T09:37:38+00:00",
+      "sha256": "9bdb26dd2b4753963b4a86cc3c6fb778152f44355d42824722691eda9797a457"
+    },
+    "k59": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k59/illustration.png",
+      "last_modified": "2026-12-21T09:37:39+00:00",
+      "sha256": "41fb0698ca268ad613a49952e9896049607ac0fd6a33f8ea79a6db01d4abbbed"
+    },
+    "k60": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k60/illustration.png",
+      "last_modified": "2026-12-21T09:37:40+00:00",
+      "sha256": "b8b294cf2741dbf882b5c7c38004a72c3a164d15ad4cdd5e90271e1d64b2f537"
+    },
+    "k61": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k61/illustration.png",
+      "last_modified": "2026-12-21T09:37:40+00:00",
+      "sha256": "a0b4e8bd4d394b51dff747196df62795302bc5fcc3748ce3826888389b1f04b6"
+    },
+    "k62": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k62/illustration.png",
+      "last_modified": "2026-12-21T09:37:41+00:00",
+      "sha256": "51a5e6b78b8e71bf0a52862c3347dcd0c0426647875acde48a86b14bdd649304"
+    },
+    "k63": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k63/illustration.png",
+      "last_modified": "2026-12-21T09:37:42+00:00",
+      "sha256": "66567aea65a9924a8fa93d63419b7a9e01e1171df1259ae5dafd992b31f9f11f"
+    },
+    "k64": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k64/illustration.png",
+      "last_modified": "2026-12-21T09:37:43+00:00",
+      "sha256": "eff48aa240d987da7fa46b330d8813bbe9d42c309ab18c638485bdd0a649bb82"
+    },
+    "k65": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k65/illustration.png",
+      "last_modified": "2026-12-21T09:37:43+00:00",
+      "sha256": "162a838ab15b6c342abf25185e7181ad0af79509f8a38840796805b6d4dc0266"
+    },
+    "k66": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k66/illustration.png",
+      "last_modified": "2026-12-21T09:37:44+00:00",
+      "sha256": "eb9408a54bece3a7a808679d90149ba79f970edc721cfb13b4f8077adadf5852"
+    },
+    "k67": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k67/illustration.png",
+      "last_modified": "2026-12-21T09:37:45+00:00",
+      "sha256": "2471aed7aae7a2431f1aff01d0b8cd95da36d31860e07b1b5d240f03298744ae"
+    },
+    "k68": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k68/illustration.png",
+      "last_modified": "2026-12-21T09:37:46+00:00",
+      "sha256": "bdd9b239aed7e0e118e7ab8c0d2db27cdf19e6e3e5b806f145a87235f0bdb479"
+    },
+    "k69": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k69/illustration.png",
+      "last_modified": "2026-12-21T09:37:46+00:00",
+      "sha256": "03744bb365ade63607aa924d0d74ecb0ccf875c7631eb67804b91e8429124582"
+    },
+    "k70": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k70/illustration.png",
+      "last_modified": "2026-12-21T09:37:47+00:00",
+      "sha256": "00809ee6d1efac50c1db7e325e8957fce6eb6957256b9e642d3a7b55a1f81d18"
+    },
+    "k71": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k71/illustration.png",
+      "last_modified": "2026-12-21T09:37:48+00:00",
+      "sha256": "05adf1e6a9612fed358e7ffd5800631e0f9ce1f6e979802def82e0caf8b2d452"
+    },
+    "k72": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k72/illustration.png",
+      "last_modified": "2026-12-21T09:37:49+00:00",
+      "sha256": "db96ee6d2b4bd38cc89a3c5b5c5704ee23f83e504114d98f3459ecf77f31559b"
+    },
+    "k73": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k73/illustration.png",
+      "last_modified": "2026-12-21T09:37:49+00:00",
+      "sha256": "39e7b712076d5145ee701b655767f7cf1b01b848d8eb10c83be966fa00e9f13e"
+    },
+    "k74": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k74/illustration.png",
+      "last_modified": "2026-12-21T09:37:50+00:00",
+      "sha256": "ce97f00c4d1236887349c3dff15901232bea107474f650afc2f7b288b76b11fd"
+    },
+    "k75": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-factory-a45247d8e99d/g03-resume/cards/k75/illustration.png",
+      "last_modified": "2026-12-21T09:37:51+00:00",
+      "sha256": "7c7d15835b1378c2eac027e43bc4736805c535d2f45e25d60bd8edc34ae3877d"
+    }
+  }
+}
