@@ -16,3 +16,5 @@ These files are copied from the [course repo](https://github.com/DataTalksClub/p
 - **hw2 helpers:** `gen.py`, `agent_utils.py`, `gpu_utils.py`, `job_gen.py`
 - **hw2 lesson notebooks:** `03-gpu-tools.ipynb`, `04-judge-loop.ipynb` (my runs, homework cells and findings added)
 - **hw2 test images:** `judge-fixtures/`
+- **hw3 orders:** `kids.csv` (the 200-order CSV from `examples/mediafactory/data/`, unchanged)
+- **hw3 helpers:** `batch_jobs.py`, `spot_resume.py`, `batch_costs.py`, `module2.py`, `pause_worker.py` (imported from a local clone of the course repo, not copied; `factory.gemma_judge()` adapts `module2.live_judge()` to one system message)
